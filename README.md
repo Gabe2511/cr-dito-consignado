@@ -4,7 +4,7 @@
 Projeto de análise de dados desenvolvido para simular o acompanhamento
 de uma carteira de recuperação de crédito. A solução integra Python
 (Jupyter Notebook), SQL (SQLite), Excel e Tableau para tratar dados,
-gerar indicadores e apoiar a análise de inadimplência.
+gerar indicadores e apoiar a análise de inadimplência de crédito de clientes.
 Aviso: a base utilizada é fictícia e destinada exclusivamente a
 fins educacionais e de portfólio.
 
@@ -17,10 +17,10 @@ Analisar a carteira de clientes e responder perguntas como:
 - Quais faixas de atraso apresentam maior exposição financeira?
 Tecnologias utilizadas
   Tecnologia               Utilização
-  Python                   Tratamento, transformação e análise dos dados
+Tableau Public/Desktop   Construção do dashboard gerencial 
+Python                   Tratamento, transformação e análise dos dados
 Jupyter Notebook         Execução documentada das etapas de análise
 Pandas e NumPy           Manipulação e tratamento dos dados
 SQLite                   Armazenamento local e consultas SQL
 SQL                      Agregações, filtros e indicadores
 Excel                    Conferência, tabelas dinâmicas e análise complementar
-# Tableau Public/Desktop   Construção do dashboard gerencial #
