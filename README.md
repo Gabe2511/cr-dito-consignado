@@ -1,4 +1,4 @@
-﻿# credito-consignado
+# credito-consignado 🏦
 
 # Gestão de Recuperação de Crédito
 Projeto de análise de dados desenvolvido para simular o acompanhamento e planejamento
